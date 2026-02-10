@@ -2,7 +2,7 @@
 
 
 📊 Walmart Sales Dashboard – Data Analysis Project
-🔹 Project Overview
+🔹 Project Overview(https://github.com/RAUNAKDAS892/Walmart-sales-analysis-/blob/main/Screenshot%202026-02-10%20153910.png)
 
 This project is an interactive Super Store Sales Dashboard built using sales dataset analysis to track performance across categories, regions, segments, and time periods. The dashboard provides business insights into sales, profit, quantity, and customer behavior to support data-driven decision making.
 
