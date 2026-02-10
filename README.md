@@ -1,7 +1,7 @@
 # Walmart-sales-analysis-
 
 
-📊 Super Store Sales Dashboard – Data Analysis Project
+📊 Walmart Sales Dashboard – Data Analysis Project
 🔹 Project Overview
 
 This project is an interactive Super Store Sales Dashboard built using sales dataset analysis to track performance across categories, regions, segments, and time periods. The dashboard provides business insights into sales, profit, quantity, and customer behavior to support data-driven decision making.
@@ -149,11 +149,3 @@ Visual Storytelling
 
 HR & Business Reporting Style Analytics
 
-If you want, next I can also write:
-
-✅ Resume project description (3–4 lines)
-✅ Interview explanation for this project
-✅ LinkedIn project post
-✅ PPT presentation script for viva/project review
-
-Just tell me which one you want next
